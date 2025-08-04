@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}About - Django Todo App{% endblock %}
+
+{% block content %}
+<section id="about" class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h2>About This App</h2>
+            <p>
+            The Django Todo App helps you organize your daily tasks efficiently. You can add new tasks, provide
+            descriptions, and set their priority levels. Use this app to keep track of your to-dos, manage your
+            workload, and boost your productivity.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h2>How the App Works</h2>
+            <p>
+                The Django Todo App allows you to manage your daily tasks through a simple and intuitive interface. When you add a new task, it is stored in the database and displayed in your task list. You can update or delete tasks as needed. The app also provides filtering and searching features to help you quickly find specific tasks. Each task can be marked as completed, making it easy to track your progress.
+            </p>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h2>How to Use This App</h2>
+            <ol>
+                <li>Enter the title of your task in the "Todo Title" field.</li>
+                <li>Provide a brief description in the "Todo Description" area.</li>
+                <li>Select the priority level for your task: Low, Medium, or High.</li>
+                <li>Click the "Add Task" button to save your task to the list.</li>
+                <li>If you want to clear the form, click the "Remove Task" button.</li>
+                <li>Use the search bar in the navigation to find specific tasks.</li>
+            </ol>
+            <p>
+                Stay organized by regularly updating your tasks and checking off completed items!
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
