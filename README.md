@@ -1,0 +1,2 @@
+# todo _list_app
+This To-Do List application is designed to help users efficiently manage their tasks. It allows users to add new tasks with a title, detailed description, and selectable priority levels (Low, Medium, High). Users can mark tasks as completed to track progress and maintain productivity. Completed tasks can be deleted to keep the task list organized and clutter-free. The app provides a simple and user-friendly interface for effective task management.
